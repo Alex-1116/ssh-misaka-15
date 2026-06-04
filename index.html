@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="content-language" content="zh-CN" />
+
+    <meta
+      name="robots"
+      content="max-snippet:-1, max-image-preview:large, max-video-preview:-1, noarchive" />
+    <style>.loader{position:relative;margin:50% auto;width:100px;}.loader:before{content:"";display:block;padding-top:100%;}.circular{-webkit-animation:rotate 2s linear infinite;animation:rotate 2s linear infinite;height:100%;transform-origin:center center;width:100%;position:absolute;top:0;bottom:0;left:0;right:0;margin:auto;}.path{stroke-dasharray:1,200;stroke-dashoffset:0;-webkit-animation:dash 1.5s ease-in-out infinite,color 6s ease-in-out infinite;animation:dash 1.5s ease-in-out infinite,color 6s ease-in-out infinite;stroke-linecap:round;}@-webkit-keyframes rotate{100%{transform:rotate(360deg);}}@keyframes rotate{100%{transform:rotate(360deg);}}@-webkit-keyframes dash{0%{stroke-dasharray:1,200;stroke-dashoffset:0;}50%{stroke-dasharray:89,200;stroke-dashoffset:-35px;}100%{stroke-dasharray:89,200;stroke-dashoffset:-124px;}}@keyframes dash{0%{stroke-dasharray:1,200;stroke-dashoffset:0;}50%{stroke-dasharray:89,200;stroke-dashoffset:-35px;}100%{stroke-dasharray:89,200;stroke-dashoffset:-124px;}}@-webkit-keyframes color{100%,0%{stroke:#d62d20;}40%{stroke:#0057e7;}66%{stroke:#008744;}80%,90%{stroke:#ffa700;}}@keyframes color{100%,0%{stroke:#d62d20;}40%{stroke:#0057e7;}66%{stroke:#008744;}80%,90%{stroke:#ffa700;}}body{background-color:#eee;}.showbox{position:absolute;top:0;bottom:0;left:0;right:0;padding:5%;}</style>
+    <link rel="manifest" href="./pwa/manifest.json" />
+    <meta name="msvalidate.01" content="18EBD22C4102B9DF5C043A298E1D5D56" />
+
+    <link rel="shortcut icon" href="./src/assets/128.ico" />
+    <meta
+      name="description"
+      content="一群琴厨为姐姐大人建立的网站，欢迎前来讨论！本网站涉及内容：番剧交流，评论等多方面。你也可以选择在此留下你的观点，可以包含《魔法禁书目录》和其番外的任何内容，欢迎你的到来～QwQ。" />
+    <meta
+      name="keywords"
+      content="Misaka Fans, misakafans, 御坂美琴, Misaka, Mikoto, Misaka Mikoto, Toaru, 魔法禁书目录, 科学超电磁炮, 某科学的超电磁炮, shbwb" />
+    <title>Misaka Mikoto -- 御坂美琴「爱我超电磁炮」</title>
+
+    <link rel="preconnect" href="https://raw.misaka-fans.space" />
+    <link
+      rel="preload"
+      as="style"
+      onload="this.onload=null; this.rel='stylesheet';"
+      href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.6.0/lxgwwenkai-regular.css" />
+    <link
+      rel="preload"
+      as="style"
+      onload="this.onload=null; this.rel='stylesheet';"
+      href="https://fonts.googleapis.com/css2?family=Yuji+Mai&display=swap" />
+    <script type="module" src="/scripts/random-player.js"></script>
+  </head>
+
+  <body dir="ltr">
+    <div id="app">
+      <!--loader-->
+      <div class="showbox">
+        <div class="loader">
+          <svg class="circular" viewBox="25 25 50 50">
+            <circle class="path" cx="50" cy="50" r="20" fill="none" stroke-width="2" stroke-miterlimit="10"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+
+  <script
+    async
+    src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js"></script>
+</html>

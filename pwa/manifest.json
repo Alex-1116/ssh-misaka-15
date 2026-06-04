@@ -1,0 +1,22 @@
+{
+  "name": "爱我超电磁炮",
+  "short_name": "爱我超电磁炮",
+  "description": "御坂粉丝站",
+  "icons": [
+    {
+      "src": "https://vue.misaka-fans.space/128.ico",
+      "sizes": "128x128",
+      "type": "ico"
+    },
+    {
+      "src": "https://vue.misaka-fans.space/512.ico",
+      "sizes": "512x512",
+      "type": "ico"
+    }
+  ],
+  "background_color": "#000000",
+  "theme_color": "#c49582",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait"
+}
